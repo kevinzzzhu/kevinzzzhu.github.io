@@ -3,6 +3,9 @@ name: Prettify gh-pages
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   format:
     runs-on: ubuntu-latest
@@ -19,7 +22,7 @@ jobs:
         uses: actions/setup-node@v4
 
       - name: Install Prettier
-        run: npm install -g prettier
+        run: npm install -g prettier@3.8.1
 
       - name: Check for Prettier
         run: npx prettier --version || echo "Prettier not found"
