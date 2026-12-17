@@ -1,10 +1,11 @@
 ---
 layout: page
 title: PickNPlay
-description: from social choice theory to real board game decisions
+description: helping groups choose board games using ranked preferences and a shared display
 importance: 1
 category: work
 related_publications: false
+last_edited: 2026-12-17
 ---
 
 I started this project from a very practical frustration: choosing a board game with a group sounds simple, but in reality it is often slow, messy, and sometimes unfair. People have different preferences, different energy levels, and different constraints (time, player count, complexity), and a lot of decisions are made by whoever speaks first or loudest.
@@ -17,20 +18,23 @@ Board game selection is a good micro world for collective decision-making. It is
 
 I want something in the middle: a system that is computationally strong, but still human-centred, transparent, and socially comfortable to use.
 
-## What I am building
+## What I built
 
-This project has two connected systems with different interaction styles:
+PickNPlay is a working research prototype with three views that share the same room.
 
-- **PickNPlay (active interaction):** a web interface where participants can explore preferences and outcomes directly, and see how small input changes affect group decisions in real time.
-- **Boardot (passive interaction):** an AI-host style facilitator that helps pace the session, summarise options, and reduce coordination burden when people do not want to micromanage every step.
+- **Host view.** The host creates a room, puts together a list of games, and opens voting. The list can come from a saved game pool or a BoardGameGeek collection.
+- **Player view.** Each player joins on a phone and ranks the games they're willing to play. A player can also indicate which games they can teach.
+- **Station.** A shared screen gives the group a place to follow the session and see the result. It also supports scanning a game box and interacting with Boardot, the spoken facilitator.
 
-Together, they form a framework for structured information flow between people and algorithms.
+For example, imagine six friends choosing games with four-seat limits. The host can cap the number of tables at two, and everyone ranks their choices on their phones. The Z3 solver uses the game capacities, eligible choices, and room settings to find an assignment. The group can then see which game and table each player has been assigned. If the room can't be seated under the selected cap, the host can revise it.
+
+Boardot handles common voice commands locally in the browser. For questions that need more context, it can draw on the room state to talk through the options. I also built a small barcode mapper so the research team could scan box images, check suggested BoardGameGeek matches, and save the confirmed links for use at the Station.
 
 <a class="pnp-teaser" href="{{ '/projects/picknplay-wireframe/' | relative_url }}">
   <span class="pnp-teaser-icon">🗺️</span>
   <span class="pnp-teaser-body">
     <strong>Explore the interactive wireframe</strong>
-    <span>Full mobile app flow — four phases, ~36 screens, click to zoom in</span>
+    <span>Explore the original mobile design across four phases</span>
   </span>
   <span class="pnp-teaser-arrow">&rarr;</span>
 </a>

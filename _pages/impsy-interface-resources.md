@@ -5,7 +5,7 @@ permalink: /projects/impsy-interface/resources/
 description: Public links and release decisions for the IMPSY honours project and NIME paper
 nav: false
 created: 2026-06-23
-last_edited: 2026-06-26
+last_edited: 2026-12-17
 tags:
   - impsy
   - resources
@@ -38,7 +38,9 @@ materials separated so the project does not collapse into only a publication ent
 Performance**  
 Hongzhe Zhu and Charles Martin, NIME 2026, June 23-26, 2026, London and online.
 
-- [Official NIME proceedings page](https://nime2026.org/proceedings/196.html)
+- [Official NIME proceedings page](https://nime.org/proceedings/2026/nime2026_102.html)
+- [DOI and supplementary materials](https://doi.org/10.5281/zenodo.20784312)
+- [Official presentation video](https://youtu.be/roAjjsT5uO0)
 - [Official NIME PDF](https://nime.org/proceedings/2026/nime2026_102.pdf)
 - [Local final paper PDF](/assets/pdf/impsy-nime-2026-paper.pdf)
 
@@ -62,9 +64,7 @@ the website. I am not hosting raw participant material, consent forms, ethics
 documents, interview transcripts, feedback PDFs, or internal review material. The
 public pages summarise the study findings and use only public-safe images.
 
-The honours thesis PDF, poster, and talk video are still treated as release decisions.
-They can be added later, but only after checking that they are appropriate for public
-distribution.
+The honours thesis PDF and the poster remain pending public release.
 
 ## Website assets
 
@@ -93,5 +93,4 @@ can repeat images for browsing.
 
 - Add the honours thesis PDF after public release is approved.
 - Add the poster PDF after Kevin confirms it should be public on the website.
-- Add the lightning talk video after the public-release and hosting decision is made.
 - Add a separate web-interface code repository after a public repo is verified.

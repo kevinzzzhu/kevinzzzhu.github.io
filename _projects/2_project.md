@@ -7,7 +7,7 @@ importance: 2
 category: work
 permalink: /projects/impsy-interface/
 related_publications: false
-last_edited: 2026-06-26
+last_edited: 2026-12-17
 ---
 
 I built the IMPSY web interface for my COMP4550 honours project at ANU. IMPSY was
@@ -124,12 +124,9 @@ That lesson is useful beyond this one system. For creative AI tools, transparenc
 more than an explanatory feature. It is part of how people decide whether they can work
 with the system, adjust their behaviour, and keep creative control.
 
-## Later public outcome
+## NIME 2026
 
-The honours project later became a NIME 2026 paper with Charles Martin: **A Web
-Interface for Real-Time Interaction with Machine Learning in Musical Performance**.
-I treat the paper as the public research milestone for this work. The fuller website
-story starts earlier, with the thesis design process and the system I built.
-
-The publication links and code links are collected on the
-[resources page](/projects/impsy-interface/resources/), after the project story.
+Charles Martin and I published the project as [_A Web Interface for Real-Time
+Interaction with Machine Learning in Musical Performance_](https://doi.org/10.5281/zenodo.20784312)
+at NIME 2026. You can [watch the presentation video](https://youtu.be/roAjjsT5uO0) or read
+my follow-up on [what musicians need to see while an AI plays]({% post_url 2026-12-17-what-musicians-need-to-see %}).
