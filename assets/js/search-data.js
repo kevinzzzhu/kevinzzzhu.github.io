@@ -30,7 +30,40 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-last-teaching-break",
+        },{id: "post-what-musicians-need-to-see-while-an-ai-plays",
+        
+          title: "What musicians need to see while an AI plays",
+        
+        description: "Following the exchange between a performer and a musical machine-learning system",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/what-musicians-need-to-see/";
+          
+        },
+      },{id: "post-what-broke-when-an-ai-agent-tried-to-book-an-appointment",
+        
+          title: "What broke when an AI agent tried to book an appointment",
+        
+        description: "Two booking bugs that only made sense when we followed the whole interaction",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/what-broke-in-the-booking-assistant/";
+          
+        },
+      },{id: "post-designing-captions-for-a-dark-cinema",
+        
+          title: "Designing captions for a dark cinema",
+        
+        description: "Timing, legibility, and recovery in a second-screen caption prototype",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/designing-captions-for-a-dark-cinema/";
+          
+        },
+      },{id: "post-last-teaching-break",
         
           title: "Last teaching break?",
         
@@ -104,7 +137,7 @@ ninja.data = [{
               window.location.href = "/projects/19_project/";
             },},{id: "projects-picknplay",
           title: 'PickNPlay',
-          description: "from social choice theory to real board game decisions",
+          description: "helping groups choose board games using ranked preferences and a shared display",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
             },},{id: "projects-arboretum-java-group-board-game",
@@ -202,6 +235,16 @@ ninja.data = [{
           description: "a brand e-commerce site built for a web authoring course",
           section: "Projects",handler: () => {
               window.location.href = "/projects/9_project/";
+            },},{id: "projects-caption",
+          title: 'Caption',
+          description: "an iPhone prototype for reading bilingual captions in a cinema",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/caption/";
+            },},{id: "projects-clinic-booking-assistant",
+          title: 'Clinic Booking Assistant',
+          description: "a React prototype for appointment booking, chat, and staff handover",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/clinic-booking-assistant/";
             },},{id: "teachings-data-science-fundamentals",
           title: 'Data Science Fundamentals',
           description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
