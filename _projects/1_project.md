@@ -67,4 +67,4 @@ The thesis is organised as:
 
 ## Current status
 
-The thesis was completed in mid 2026 as my Master's advanced research project. A paper based on it is now under review for CHI 2027.
+I completed the thesis in mid-2026 as my Master's advanced research project and am continuing to develop the research.

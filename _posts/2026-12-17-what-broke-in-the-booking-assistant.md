@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: What broke when an AI agent tried to book an appointment
 date: 2026-12-17 13:00:00 +1100
 description: Two booking bugs that only made sense when we followed the whole interaction

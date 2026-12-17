@@ -29,5 +29,3 @@ The staff console shows where a booking came from and why a conversation was han
 ## How I directed the build
 
 I set the brief and approved the plan. Claude Opus led integration and review, and Gemini workers implemented the interface and design system, the simulated backend and agent loop, and the tests across two separate worktrees. A second review turned failures such as shifted appointment times and booking the wrong slot into regression tests.
-
-I unpacked two of those failures in [What broke when an AI agent tried to book an appointment]({% post_url 2026-12-17-what-broke-in-the-booking-assistant %}).

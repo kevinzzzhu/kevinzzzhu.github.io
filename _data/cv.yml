@@ -137,7 +137,6 @@ cv:
         highlights:
           - Built the system with a React front end, Python backend components, and computer-vision-supported interaction flows for capturing board game information and supporting user choice.
           - Focused on iterative UX evaluation, accessible interaction design, and making recommendation results understandable to non-technical users.
-          - Paper based on the project now under review for CHI 2027.
 
       - name: IMPSY Interactive Machine Learning Interface
         url: https://kevinzzzhu.github.io/projects/impsy-interface/
