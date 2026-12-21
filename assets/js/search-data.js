@@ -30,7 +30,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-what-musicians-need-to-see-while-an-ai-plays",
+        },{id: "post-i-received-a-phd-offer-from-anu",
+        
+          title: "I received a PhD offer from ANU",
+        
+        description: "A PhD admission offer from the School of Computing at the Australian National University",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/phd-offer-from-anu/";
+          
+        },
+      },{id: "post-what-musicians-need-to-see-while-an-ai-plays",
         
           title: "What musicians need to see while an AI plays",
         
@@ -39,17 +50,6 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2026/what-musicians-need-to-see/";
-          
-        },
-      },{id: "post-what-broke-when-an-ai-agent-tried-to-book-an-appointment",
-        
-          title: "What broke when an AI agent tried to book an appointment",
-        
-        description: "Two booking bugs that only made sense when we followed the whole interaction",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/what-broke-in-the-booking-assistant/";
           
         },
       },{id: "post-designing-captions-for-a-dark-cinema",
